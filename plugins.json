@@ -108,6 +108,13 @@
       "versions": {
         "1.2.6": "18c0d7fc9fb7bd98430cd698578607c70f0af320"
       }
+    },
+    {
+      "id": "sakuratools.emotion_pool",
+      "repository": "https://github.com/xing-mato/Sakura-emotion",
+      "versions": {
+        "1.0.0-beta.9": "7ca35f84f4780cccc49bffeecd33c0c12a6a5f30"
+      }
     }
   ]
 }
