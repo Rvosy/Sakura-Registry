@@ -101,6 +101,13 @@
       "versions": {
         "1.0.0": "b5db8dd8bfada8b216ad2cc0c17302bc6bea9dbe"
       }
+    },
+    {
+      "id": "sakura.remote",
+      "repository": "https://github.com/FHSLX/sakura-remote-plugin",
+      "versions": {
+        "1.2.6": "18c0d7fc9fb7bd98430cd698578607c70f0af320"
+      }
     }
   ]
 }
