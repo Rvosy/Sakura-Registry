@@ -122,6 +122,13 @@
       "versions": {
         "0.3.21": "5d0b7b287eca2cd7684bdf252b992406f982fb82"
       }
+    },
+    {
+      "id": "sakura.model.gemini_web",
+      "repository": "https://github.com/YukiRinne/sakura-model-gemini-web",
+      "versions": {
+        "0.6.0": "fa2707d179d2e9debf997e7049cf1cd4301cf8d3"
+      }
     }
   ]
 }
